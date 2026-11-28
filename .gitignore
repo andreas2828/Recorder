@@ -1,0 +1,35 @@
+﻿# MiniGit snapshot metadata
+.minigit/
+_meta.json
+
+# Rust build & portable outputs
+# Cargo.lock is retained for reproducible application builds.
+target/
+dist/
+build/
+
+# Secrets, runtime state, logs, and local recordings/FFmpeg
+*.env
+data/
+logs/
+settings.json
+Recordings/
+/ffmpeg.exe
+.recorder-*.partial.mp4
+
+# Kanban generated board & local user test results
+**/board.html
+**/user_tests.json
+**/user_tests_archive.json
+**/user_decisions.json
+**/.*.tmp
+docs/.archive_*.tmp
+
+# Agent worktrees
+.claude/worktrees/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
